@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ed Forum Ops"
+  short_description: "Read and write Ed forum threads"
+  default_prompt: "Use $ed-forum-ops to read or update Ed Discussion threads through the saved session."

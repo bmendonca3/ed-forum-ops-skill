@@ -1,0 +1,5 @@
+# Local Ed session state - never commit
+storage_state.json
+__pycache__/
+*.pyc
+.DS_Store
